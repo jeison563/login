@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LOGIN -->
+        <div class="card">
+            <h2>Iniciar Sesión</h2>
+
+            <input type="text" id="loginUsername" placeholder="Usuario">
+            <input type="password" id="loginPassword" placeholder="Contraseña">
+
+            <button onclick="login()">Ingresar</button>
+        </div>
+
+        <!-- REGISTER -->
+        <div class="card">
+            <h2>Crear Cuenta</h2>
+
+            <input type="text" id="registerUsername" placeholder="Usuario">
+            <input type="password" id="registerPassword" placeholder="Contraseña">
+            <input type="number" id="registerEdad" placeholder="Edad">
+
+            <button onclick="register()">Registrarse</button>
+        </div>
+
+    </div>
+
+    <!-- MENSAJES -->
+    <div id="mensaje" style="text-align:center; margin-top:20px; font-weight:bold;"></div>
+
+    <script src="/js/app.js"></script>
+</body>
+
+</html>
