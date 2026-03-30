@@ -7,7 +7,7 @@ import com.example.login.service.AuthService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
-import java.util.Map; //  IMPORTANTE
+import java.util.Map;
 
 @RestController
 @RequestMapping("/api/auth")
@@ -23,8 +23,14 @@ public class AuthController {
     }
 
     @PostMapping("/register")
-    public Map<String, String> register(@RequestBody User user) { // CAMBIO AQUÍ
+    public Map<String, String> register(@RequestBody User user) {
+
+        // ✅ VALIDAR SI YA EXISTE
+        if (service.findByUsername(user.getUsername()) != null) {
+            return Map.of("message", "Usuario ya existe");
+        }
+
         service.register(user);
-        return Map.of("message", "Usuario registrado"); // CAMBIO AQUÍ
+        return Map.of("message", "Usuario registrado");
     }
 }
