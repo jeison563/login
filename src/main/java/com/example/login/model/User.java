@@ -14,6 +14,9 @@ public class User {
     private String password;
     private int edad;
 
+    // ✅ NUEVO CAMPO
+    private String email;
+
     public Long getId() {
         return id;
     }
@@ -40,5 +43,14 @@ public class User {
 
     public void setEdad(int edad) {
         this.edad = edad;
+    }
+
+    // ✅ GET Y SET DE EMAIL
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
     }
 }

@@ -13,6 +13,11 @@ public class AuthService {
     @Autowired
     private UserRepository repo;
 
+    // ✅ NUEVO MÉTODO (IMPORTANTE)
+    public User findByUsername(String username) {
+        return repo.findByUsername(username);
+    }
+
     // LOGIN
     public LoginResponse login(LoginRequest req) {
 
@@ -46,7 +51,7 @@ public class AuthService {
             throw new RuntimeException("Password vacío");
         }
 
-        // Validar edad (si la usas)
+        // Validar edad
         if (user.getEdad() <= 0 || user.getEdad() > 120) {
             throw new RuntimeException("Edad inválida");
         }

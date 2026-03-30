@@ -26,7 +26,12 @@
             <h2>Crear Cuenta</h2>
 
             <input type="text" id="registerUsername" placeholder="Usuario">
+            <input type="email" id="registerEmail" placeholder="Correo (@gmail.com)">
+
+            <!-- CONTRASEÑAS OCULTAS -->
             <input type="password" id="registerPassword" placeholder="Contraseña">
+            <input type="password" id="confirmPassword" placeholder="Confirmar contraseña">
+
             <input type="number" id="registerEdad" placeholder="Edad">
 
             <button onclick="register()">Registrarse</button>
@@ -34,8 +39,8 @@
 
     </div>
 
-    <!-- MENSAJES -->
-    <div id="mensaje" style="text-align:center; margin-top:20px; font-weight:bold;"></div>
+    <!-- MENSAJE ABAJO -->
+    <div id="mensaje"></div>
 
     <script src="/js/app.js"></script>
 </body>
